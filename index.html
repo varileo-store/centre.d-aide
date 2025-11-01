@@ -1,0 +1,100 @@
+<!-- FAQ — VARILEO : version futuriste noir & blanc -->
+<section id="faq" style="max-width:800px; margin:80px auto; font-family:'Poppins', sans-serif; padding:20px; color:#fff; background-color:#000;">
+
+  <h2 style="text-align:center; margin-bottom:40px; font-size:2rem; letter-spacing:2px; background:linear-gradient(90deg,#fff,#999); -webkit-background-clip:text; color:transparent; text-transform:uppercase;">
+    FAQ — Varileo
+  </h2>
+
+  <div class="faq-item" style="margin-bottom:15px; border:1px solid #222; border-radius:12px; background:rgba(255,255,255,0.03); backdrop-filter:blur(12px); padding:18px; transition:all 0.3s ease;">
+    <button class="faq-toggle" style="width:100%; text-align:left; background:none; border:none; font-weight:600; font-size:1rem; cursor:pointer; color:#fff;">
+      Comment se faire rembourser en intégralité ?
+    </button>
+    <div class="faq-body" hidden style="margin-top:12px; color:#ccc; line-height:1.6;">
+      Pour vous faire rembourser, envoyez un mail à 
+      <a href="mailto:instant.eats@gmx.com" style="color:#fff; text-decoration:none; border-bottom:1px solid #555;">varileo@email.com</a>.<br>
+      <strong>Précisez l’adresse e-mail utilisée pour l’abonnement.</strong> Votre demande est prioritaire et traitée sous 1 à 3 jours.
+    </div>
+  </div>
+
+  <div class="faq-item" style="margin-bottom:15px; border:1px solid #222; border-radius:12px; background:rgba(255,255,255,0.03); backdrop-filter:blur(12px); padding:18px;">
+    <button class="faq-toggle" style="width:100%; text-align:left; background:none; border:none; font-weight:600; font-size:1rem; cursor:pointer; color:#fff;">
+      Mon espace FORGE Membership est déformé ou inaccessible
+    </button>
+    <div class="faq-body" hidden style="margin-top:12px; color:#ccc; line-height:1.6;">
+      Contactez-nous à 
+      <a href="mailto:varileo@email.com" style="color:#fff; text-decoration:none; border-bottom:1px solid #555;">varileo@email.com</a>.<br>
+      Indiquez votre email Gumroad et ajoutez une capture du problème. Un nouvel accès vous sera généré sous 1 à 3 jours.
+    </div>
+  </div>
+
+  <div class="faq-item" style="margin-bottom:15px; border:1px solid #222; border-radius:12px; background:rgba(255,255,255,0.03); backdrop-filter:blur(12px); padding:18px;">
+    <button class="faq-toggle" style="width:100%; text-align:left; background:none; border:none; font-weight:600; font-size:1rem; cursor:pointer; color:#fff;">
+      Y a-t-il un essai gratuit ?
+    </button>
+    <div class="faq-body" hidden style="margin-top:12px; color:#ccc; line-height:1.6;">
+      Oui. L’essai gratuit vous permet de découvrir sans engagement. Annulez à tout moment, sans frais.
+    </div>
+  </div>
+
+  <div class="faq-item" style="margin-bottom:15px; border:1px solid #222; border-radius:12px; background:rgba(255,255,255,0.03); backdrop-filter:blur(12px); padding:18px;">
+    <button class="faq-toggle" style="width:100%; text-align:left; background:none; border:none; font-weight:600; font-size:1rem; cursor:pointer; color:#fff;">
+      Quels modes de paiement sont acceptés ?
+    </button>
+    <div class="faq-body" hidden style="margin-top:12px; color:#ccc; line-height:1.6;">
+      Cartes bancaires et PayPal, pour une expérience fluide et sécurisée.
+    </div>
+  </div>
+
+  <div class="faq-item" style="margin-bottom:15px; border:1px solid #222; border-radius:12px; background:rgba(255,255,255,0.03); backdrop-filter:blur(12px); padding:18px;">
+    <button class="faq-toggle" style="width:100%; text-align:left; background:none; border:none; font-weight:600; font-size:1rem; cursor:pointer; color:#fff;">
+      Problème technique avec une recette ou une vidéo
+    </button>
+    <div class="faq-body" hidden style="margin-top:12px; color:#ccc; line-height:1.6;">
+      1. Vérifiez votre connexion.  
+      2. Rechargez la page.  
+      3. Essayez un autre navigateur.  
+      Si le problème persiste, écrivez-nous avec une capture d’écran.
+    </div>
+  </div>
+
+  <div class="faq-item" style="margin-bottom:15px; border:1px solid #222; border-radius:12px; background:rgba(255,255,255,0.03); backdrop-filter:blur(12px); padding:18px;">
+    <button class="faq-toggle" style="width:100%; text-align:left; background:none; border:none; font-weight:600; font-size:1rem; cursor:pointer; color:#fff;">
+      Que se passe-t-il après les 7 jours d’essai ?
+    </button>
+    <div class="faq-body" hidden style="margin-top:12px; color:#ccc; line-height:1.6;">
+      Après 7 jours, l’abonnement démarre automatiquement.  
+      Un mail vous avertira 2 jours avant la fin de l’essai.  
+      Vous pouvez annuler à tout moment.
+    </div>
+  </div>
+
+</section>
+
+<script>
+  document.querySelectorAll('.faq-toggle').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const body = btn.nextElementSibling;
+      body.hidden = !body.hidden;
+      btn.parentElement.style.background = body.hidden 
+        ? 'rgba(255,255,255,0.03)' 
+        : 'rgba(255,255,255,0.08)';
+      btn.style.color = body.hidden ? '#fff' : '#0ff';
+    });
+  });
+</script>
+
+<style>
+  body {
+    background-color: #000;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+  }
+  .faq-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 12px rgba(255,255,255,0.1);
+  }
+  a:hover {
+    color: #0ff !important;
+  }
+</style>
